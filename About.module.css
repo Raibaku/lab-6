@@ -1,0 +1,19 @@
+.page { padding-top: 65px; max-width: 900px; }
+.intro { max-width: 680px; }
+.eyebrow { color: #d28a00; font-size: 11px; font-weight: 800; letter-spacing: 1.5px; }
+.intro h1 { margin-top: 14px; }
+.intro h1 span { color: #d28a00; }
+.intro > p { font-size: 16px; line-height: 1.8; max-width: 600px; }
+.panel { background: #102a43; color: white; border-radius: 17px; padding: 30px 34px; margin: 38px 0; }
+.panel h2 { font: 800 22px 'Manrope'; margin: 0 0 12px; }
+.panel p { color: #c5d3df; line-height: 1.8; margin: 0; }
+.subheading { font: 800 25px 'Manrope'; margin: 0 0 20px; }
+.techGrid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.techCard { padding: 22px; background: white; border: 1px solid #e4ebf0; border-radius: 14px; }
+.techCard > span { display: grid; place-items: center; width: 42px; height: 42px; background: #fff3d8; color: #bd7d00; border-radius: 12px; }
+.techCard h3 { font: 800 17px 'Manrope'; margin: 15px 0 7px; }
+.techCard p { color: #71859a; font-size: 13px; line-height: 1.7; margin: 0; }
+.note { margin-top: 25px; padding: 23px 25px; border-left: 4px solid #f3a712; background: #fff; border-radius: 0 12px 12px 0; }
+.note b { font: 800 16px 'Manrope'; }
+.note p { color: #71859a; line-height: 1.7; margin: 8px 0 0; }
+@media (max-width: 600px) { .page { padding-top: 42px; } .panel { padding: 23px; } .techGrid { grid-template-columns: 1fr; } }

@@ -1,0 +1,12 @@
+.header { background: #102a43; color: white; }
+.inner { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.logo { display: flex; align-items: center; gap: 10px; font: 800 20px 'Manrope', sans-serif; letter-spacing: -.5px; }
+.logoIcon { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 12px; background: #f3a712; color: #102a43; }
+.logoAccent { color: #f3a712; }
+.nav { display: flex; align-items: center; gap: 30px; }
+.nav a { color: #c5d3df; font-size: 14px; font-weight: 600; transition: color .2s; }
+.nav a:hover, .nav .active { color: #f3a712; }
+@media (max-width: 560px) {
+  .inner { padding: 14px 0; align-items: flex-start; flex-direction: column; gap: 14px; }
+  .nav { width: 100%; justify-content: space-between; gap: 12px; }
+}

@@ -1,0 +1,28 @@
+.hero { background: linear-gradient(115deg, #102a43 0%, #174c66 100%); color: white; overflow: hidden; }
+.heroInner { min-height: 500px; display: grid; grid-template-columns: 1.1fr .9fr; align-items: center; gap: 30px; }
+.heroText { padding: 70px 0; }
+.eyebrow { display: inline-flex; align-items: center; gap: 8px; color: #f3b632; font-size: 11px; font-weight: 700; letter-spacing: 1.5px; }
+.hero h1 { font: 800 clamp(42px, 6vw, 68px)/1.08 'Manrope', sans-serif; letter-spacing: -2.5px; margin: 22px 0; }
+.hero h1 em { color: #f3b632; font-style: normal; }
+.heroText p { max-width: 470px; color: #c5d3df; line-height: 1.8; font-size: 16px; margin-bottom: 30px; }
+.button { display: inline-flex; align-items: center; gap: 12px; background: #f3a712; color: #102a43; border-radius: 9px; padding: 15px 20px; font-weight: 700; transition: transform .2s, background .2s; }
+.button:hover { transform: translateY(-3px); background: #ffc247; }
+.heroVisual { min-height: 400px; display: grid; place-items: center; position: relative; }
+.globe { font-size: clamp(170px, 25vw, 280px); filter: drop-shadow(0 25px 35px #061b2b88); animation: float 5s ease-in-out infinite; }
+@keyframes float { 0%,100% { transform: translateY(0) rotate(-5deg); } 50% { transform: translateY(-15px) rotate(5deg); } }
+.floatCard { position: absolute; bottom: 60px; left: 0; display: flex; align-items: center; gap: 12px; background: white; color: #17324d; padding: 13px 18px; border-radius: 13px; box-shadow: 0 12px 35px #061b2b55; }
+.floatCard > span { font-size: 27px; }
+.floatCard b, .floatCard small { display: block; }
+.floatCard b { font: 800 20px 'Manrope'; }
+.floatCard small { color: #71859a; font-size: 11px; }
+.coordinate { position: absolute; top: 70px; right: 0; color: #9cb4c7; font-size: 10px; letter-spacing: 1.5px; }
+.features { padding-top: 75px; }
+.sectionHeading { text-align: center; margin-bottom: 35px; }
+.sectionHeading span { color: #d28a00; font-size: 11px; font-weight: 800; letter-spacing: 1.6px; }
+.sectionHeading h2 { font: 800 clamp(24px, 4vw, 34px) 'Manrope'; margin: 10px 0; }
+.featureGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.feature { background: white; border: 1px solid #e6edf2; border-radius: 16px; padding: 27px; }
+.featureIcon { width: 45px; height: 45px; display: grid; place-items: center; background: #fff3d8; color: #bd7d00; border-radius: 13px; }
+.feature h3 { font: 700 18px 'Manrope'; margin: 20px 0 8px; }
+.feature p { color: #71859a; font-size: 14px; line-height: 1.7; margin: 0; }
+@media (max-width: 700px) { .heroInner { grid-template-columns: 1fr; gap: 0; } .heroText { padding: 55px 0 10px; } .heroVisual { min-height: 290px; } .globe { font-size: 190px; } .floatCard { bottom: 20px; left: 8%; } .coordinate { top: 25px; right: 8%; } .featureGrid { grid-template-columns: 1fr; } .features { padding-top: 55px; } }
